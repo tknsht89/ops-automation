@@ -17,3 +17,6 @@ Get-ChildItem -Path .\practice\shared-folder -Recurse -File
 
 ## 完了の条件
 経理・総務・営業のフォルダーの中のファイルが、すべて表示されること（9件）。
+
+## 責任者の記録
+- 2026-12-04：フォルダの中身をすべて一覧で出力した
