@@ -1,0 +1,3 @@
+# 練習で作られるファイルは公開しない
+practice/output/*
+!practice/output/.gitkeep

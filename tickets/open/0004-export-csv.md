@@ -1,0 +1,22 @@
+# 0004 ファイルの一覧を表にして保存したい
+
+- 依頼者：小川さん（総務）
+- 種類：作る依頼
+- 段階：0
+- 目安：15分
+- 覚えること：`Select-Object`（必要な項目だけを選ぶ）、`Export-Csv`（表のファイルに保存する）
+- 前に覚えたこと：`Get-ChildItem`、`|`
+
+## 依頼内容
+この前の一覧、とても助かりました！ あれをExcelで開ける形で保存できますか？ 名前と大きさと、最後に更新した日があれば十分です。
+
+## 打ち込むコード
+```powershell
+Get-ChildItem -Path .\practice\shared-folder -Recurse -File |
+    Select-Object Name, Length, LastWriteTime |
+    Export-Csv -Path .\practice\output\file-list.csv -NoTypeInformation -Encoding UTF8
+```
+※ 3行に分かれていますが、まとめて貼り付けて実行して大丈夫です。行の最後の `|` は「次の行に続く」という意味にもなります。
+
+## 完了の条件
+`practice\output\file-list.csv` ができていて、Excelで開くと9件の行が並んでいること。
