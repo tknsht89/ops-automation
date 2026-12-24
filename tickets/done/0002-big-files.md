@@ -18,3 +18,6 @@ Get-ChildItem -Path .\practice\shared-folder -Recurse -File | Sort-Object Length
 
 ## 完了の条件
 いちばん上に「顧客訪問メモ.txt」が表示されること。
+
+## 責任者の記録
+- 2026-12-24：共有フォルダーのファイルを出してファイルを大きい順にだした
