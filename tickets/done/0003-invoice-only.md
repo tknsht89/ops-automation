@@ -18,3 +18,6 @@ Get-ChildItem -Path .\practice\shared-folder -Recurse -File | Where-Object { $_.
 
 ## 完了の条件
 請求書のファイルが3件だけ表示されること。
+
+## 責任者の記録
+- 2026-12-31：共有フォルダーの中身を出して請求書と名前に入っているファイルをだした

@@ -8,6 +8,7 @@
 |---|---|---|
 | [Get-ChildItem](Get-ChildItem.md) | フォルダーの中身を一覧にする | 0001 |
 | [Sort-Object](Sort-Object.md) | 結果を並べ替える（大きい順など） | 0002 |
+| [Where-Object](Where-Object.md) | 条件に合うものだけを残す | 0003 |
 
 ## 1件の書き方
 
