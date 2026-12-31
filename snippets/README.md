@@ -19,6 +19,6 @@
 - できること：
 - 例：
 - 覚えた依頼：
-- 動作確認：済（Windows PowerShell 5.1）
+- 動作確認：済（使ったPowerShellの版。例：PowerShell 7）
 - メモ：（利用者の1行）
 ```

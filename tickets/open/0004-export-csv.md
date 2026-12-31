@@ -16,11 +16,12 @@
 ```powershell
 Get-ChildItem -Path .\practice\shared-folder -Recurse -File |
     Select-Object Name, Length, LastWriteTime |
-    Export-Csv -Path .\practice\output\file-list.csv -NoTypeInformation -Encoding UTF8
+    Export-Csv -Path .\practice\output\file-list.csv -NoTypeInformation -Encoding utf8BOM
 ```
 **変えるところ：** 保存するファイルの名前を、`file-list.csv` から `shared-files.csv` に変えてから実行してください。
 
-※ 3行に分かれていますが、まとめて貼り付けて実行して大丈夫です。行の最後の `|` は「次の行に続く」という意味にもなります。
+※ 3行に分かれていますが、1回の入力として続けて打ちます。行の最後の `|` は「次の行に続く」という意味にもなります。
+※ `utf8BOM` は、Excelで日本語が文字化けしないようにする指定です（PowerShell 7用）。
 
 ## 完了の条件
 `practice\output\shared-files.csv` ができていて、Excelで開くと9件の行が並んでいること。
